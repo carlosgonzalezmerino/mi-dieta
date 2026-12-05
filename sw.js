@@ -1,4 +1,4 @@
-const CACHE_NAME = "mi-dieta-v2";
+const CACHE_NAME = "mi-dieta-v3";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
